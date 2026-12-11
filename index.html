@@ -3,8 +3,82 @@
 <html>
 <head>
     <title>Login Form</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        form {
+            background-color: white;
+            padding: 30px;
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        label {
+            font-weight: bold;
+            color: #444;
+        }
+
+        input[type="text"],
+        input[type="password"] {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            box-sizing: border-box;
+        }
+
+        input:focus {
+            outline: none;
+            border-color: #007bff;
+        }
+
+        button {
+            background-color: #007bff;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            width: 48%;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #0056b3;
+        }
+
+        input[type="reset"] {
+            background-color: #dc3545;
+            color: white;
+            padding: 10px;
+            border: none;
+            border-radius: 5px;
+            width: 48%;
+            cursor: pointer;
+        }
+
+        input[type="reset"]:hover {
+            background-color: #a71d2a;
+        }
+    </style>
 </head>
-<body> 
+
+<body>
 
     <h2>Login Form</h2>
 
@@ -15,7 +89,7 @@
         <label>Password:</label><br>
         <input type="password" name="password" placeholder="Enter password"><br><br>
 
-   <button>Login</button>
+        <button>Login</button>
         <input type="reset" value="Clear">
     </form>
 
